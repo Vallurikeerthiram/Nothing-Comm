@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Nothing OS 3.0 Precision Glyph Transceiver & Acoustic Hardware Icon -->
+
+    <!-- Outer Segmented Glyph Arc 1: Top-Right Radial Light Strip -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M 54,23 A 31,31 0 0,1 85,54" />
+
+    <!-- Outer Segmented Glyph Arc 2: Bottom-Left Radial Light Strip -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M 54,85 A 31,31 0 0,1 23,54" />
+
+    <!-- Nothing Acoustic Dot-Matrix Nodes (Top-Right Satellite Array) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 76,28 A 1.8,1.8 0 1,1 75.99,28 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 82,34 A 1.8,1.8 0 1,1 81.99,34 Z" />
+
+    <!-- Nothing Minimalist Geometric Handset Communicator Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 39.5,68.5 C 44.5,73.5 50.8,76.5 56.5,75.0 C 58.2,74.5 59.8,73.0 60.5,71.2 L 62.8,66.2 C 63.4,64.8 63.0,63.2 61.8,62.2 L 56.5,57.5 C 55.4,56.5 53.8,56.5 52.8,57.5 L 50.5,59.8 C 47.0,57.2 43.8,54.0 41.2,50.5 L 43.5,48.2 C 44.5,47.2 44.5,45.6 43.5,44.5 L 38.8,39.2 C 37.8,38.0 36.2,37.6 34.8,38.2 L 29.8,40.5 C 28.0,41.2 26.5,42.8 26.0,44.5 C 24.5,50.2 27.5,61.5 39.5,68.5 Z" />
+
+    <!-- Centered Transceiver Core: Teenage Engineering Red Optical Dot -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M 54,54 A 3.2,3.2 0 1,1 53.99,54 Z" />
+
+    <!-- Inner Concentric Glyph Core Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:pathData="M 54,46 A 8,8 0 1,1 53.99,46 Z" />
+</vector>
