@@ -1,8 +1,21 @@
-# Nothing OS Dialer (VoidCaller v2)
+# Nothing Comm (`tech.nothing.dialer`)
 
 Custom OEM-grade Nothing OS Phone, In-App Contacts & In-Call Dialer (`tech.nothing.dialer`) engineered for **Nothing Phone (3a)** (`Nothing/Pacman/Pacman:16`).
 
-## v2 Release Highlights
+## Current Status & Known Limitations
+- **Core Phone Experience**: Calling, dialpad, in-call screen, swipe gestures, and in-app contacts are **working**.
+- **Call Recordings**: Currently needs to be fixed.
+- **Voicemail (Beta)**: In beta and currently not working as expected.
+- **Minor Rough Edges**: There may be minor bugs and UI/edge-case issues that still need to be fixed.
+
+## Contributing, Feedback & Suggestions
+Contributions are very welcome! Feel free to fork the repository and submit a Pull Request for bug fixes or improvements.
+
+Have feedback, a bug report, or a feature suggestion?
+- **Report a Bug / Request a Feature**: [Open a GitHub Issue](https://github.com/Vallurikeerthiram/Nothing-Comm/issues/new)
+- **Share Feedback & Suggestions**: [Start a GitHub Discussion](https://github.com/Vallurikeerthiram/Nothing-Comm/discussions)
+
+## Release Highlights
 - **Pure OLED Black Interface & Direct Top-Right Settings Action**:
   - Clean distraction-free `#0B0B0C` pitch-black interface.
   - Removed the redundant 1-item 3-dot dropdown menu; tapping the top-right header action button now navigates directly to **Settings** with a smooth slide-and-fade transition.
